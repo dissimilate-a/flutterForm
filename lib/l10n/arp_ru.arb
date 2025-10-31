@@ -1,0 +1,21 @@
+{
+  "title": "Форма",
+  "login": "Вход",
+  "email": "Электронная почта",
+  "password": "Пароль",
+  "rememberMe": "Запомнить меня",
+  "dontHaveAccount": "Нет аккаунта? Зарегистрироваться",
+  "signUp": "Регистрация",
+  "profile": "Профиль",
+  "logout": "Выход",
+  "error": "Ошибка",
+  "selectLanguage": "Выберите язык",
+  "welcome": "Добро пожаловать, {name}!",
+  "passwordsDontMatch": "Пароли не совпадают",
+  "confirm": "Подтверждение",
+  "english": "Английский",
+  "russian": "Русский",
+  "emailRequired": "Введите Email",
+  "passwordRequired": "Введите пароль",
+  "confirmPasswordRequired": "Подтвердите пароль"
+}
